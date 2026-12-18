@@ -1,0 +1,12 @@
+tup = (1,"darshan",2,3,4,"shubh")
+name = list(tup)
+name.append("kajal")
+name.pop(3)
+tup = tuple(name)
+print(tup)
+name1 = (1,"shubh",2, "darshan",3,2,4,2, "india", "america")
+# rest = name1.count("shubh")
+# rest = name1.index("shubh")
+rest = name1.index(2, 4, 8)
+print(rest)
+
